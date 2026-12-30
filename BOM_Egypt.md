@@ -13,7 +13,7 @@ Local Egyptian retail pricing referenced from **RAM Electronics**, **Future Elec
 | 7 | 1 Ω Shunt Resistors (`10∥` per MOSFET = `0.1 Ω`) | 40 | ~0.75 | 30 | $0.56 | Local resistor packs |
 | 8 | 2N2222 + 2N2907 + 2× 1N5819 Schottky | 1 set | ~20 | 20 | $0.37 | High-side fan driver + `PA4` clamp |
 | 9 | 20 kΩ Pot, 2× Tactile Buttons, Passives, Perfboard, Heavy Wire, Thermal Paste | 1 lot | ~90 | 90 | $1.67 | `5k/9k/2.2k`, `100k/5k`, `100 nF`, `100 Ω`, `500 Ω` |
-| 10 | CPU Aluminum Heatsink + 12 V 3-Wire Fan | 1 | 0 (or 200) | 0 | $0.00 | Salvaged PC cooler (`~200 EGP` used) |
+| 10 | CPU Aluminum Heatsink + 12 V 3-Wire Fan | 1 | 0 (or 200) | 0 | $0.00 | Salvaged PC cooler (`~200 EGP` used) or small one at ram for 145 EGP|
 | | **Total (Salvaged Cooler)** | | | **~506 EGP** | **~$9.40** | |
 | | **Total (With Used PC Cooler)** | | | **~706 EGP** | **~$13.15** | |
 
