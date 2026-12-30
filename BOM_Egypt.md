@@ -9,7 +9,7 @@ Local Egyptian retail pricing referenced from **RAM Electronics**, **Future Elec
 | 3 | LM358 Dual Op-Amp | 2 | 10 | 20 | $0.37 | Future Electronics / RAM |
 | 4 | 16×2 HD44780 Character LCD (1602) | 1 | 65 | 65 | $1.21 | RAM Electronics |
 | 5 | LM317T 1.5 A Linear Regulator | 1 | 6 | 6 | $0.11 | RAM Electronics (`12 V → 5 V`) |
-| 6 | 10 kΩ NTC Thermistor (`B=3950`) | 1 | 3 | 3 | $0.06 | Lampatronics (mica-insulated) |
+| 6 | 10 kΩ NTC Thermistor (`B=3950`) | 1 | 3 | 3 | $0.06 | Free Electroncis |
 | 7 | 1 Ω Shunt Resistors (`10∥` per MOSFET = `0.1 Ω`) | 40 | ~0.75 | 30 | $0.56 | Local resistor packs |
 | 8 | 2N2222 + 2N2907 + 2× 1N5819 Schottky | 1 set | ~20 | 20 | $0.37 | High-side fan driver + `PA4` clamp |
 | 9 | 20 kΩ Pot, 2× Tactile Buttons, Passives, Perfboard, Heavy Wire, Thermal Paste | 1 lot | ~90 | 90 | $1.67 | `5k/9k/2.2k`, `100k/5k`, `100 nF`, `100 Ω`, `500 Ω` |
