@@ -1,0 +1,16 @@
+# Build artifacts & IDE files
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+.metadata/
+.settings/
+*.launch
+.DS_Store
+Thumbs.db
